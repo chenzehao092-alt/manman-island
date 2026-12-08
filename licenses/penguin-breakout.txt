@@ -1,0 +1,44 @@
+企鹅打砖块 / Little Paws Island
+Source repository: https://github.com/jakesgordon/javascript-breakout
+Pinned commit: eed59e2affa9423b93d2ac8ff93061bb88b33284
+Upstream code license: MIT (allows use, modification, distribution and sale with notice retention)
+License source: https://github.com/jakesgordon/javascript-breakout/blob/eed59e2affa9423b93d2ac8ff93061bb88b33284/LICENSE
+
+Copyright (c) 2011, 2012, 2013, 2014, 2015, 2016 Jake Gordon and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+
+All sounds come from The Freesound Project (www.freesound.org) and are licensed
+under the creative commons license (http://creativecommons.org/licenses/by-nd/2.0/)
+
+A list of sounds and authors attribution can be found here:
+
+  http://www.freesound.org/usersAttribution.php?id=2227288
+
+
+
+
+LOCAL EDITION NOTES
+Only the listed JavaScript logic is adapted. No upstream images, audio, original level layouts, logos or branded presentation are distributed in the playable game.
+All original upstream audio and images are excluded from this playable build.
+Animal and scene graphics are original Canvas geometry plus local project animal SVGs. No external network resources or fonts are required.
+Original local adaptation and geometric artwork generated for this project: available under the MIT terms above.
+

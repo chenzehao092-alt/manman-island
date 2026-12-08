@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6ef">
+  <title>猫猫 2048 · 慢慢岛</title>
+  <link rel="icon" href="../../assets/animals/cat.svg">
+  <link rel="stylesheet" href="../../shared/game.css"><link rel="stylesheet" href="style/main.css">
+  <script src="../../catalog.js" defer></script>
+  <script src="../../shared/game.js" defer></script>
+</head>
+<body data-animal="cat" data-game="cat-2048">
+  <main class="container">
+    <a class="back-link" href="../../">← 回慢慢岛</a>
+    <header class="heading">
+      <div><img class="animal-portrait animal-avatar" src="../../assets/animals/cat.svg" alt="猫猫"><p class="eyebrow">CAT CLUB · 慢慢来就好</p><h1>猫猫 <span>2048</span></h1></div>
+      <div class="scores-container">
+        <div class="score-box"><span>本局得分</span><div class="score-container" aria-label="本局得分">0</div></div>
+        <div class="score-box best"><span>最高纪录</span><div class="best-container" aria-label="最高纪录">0</div></div>
+      </div>
+    </header>
+    <div class="above-game">
+      <p>两只一样的猫，合成下一只。<br><strong>今天的目标：一起摸到猫猫王。</strong></p>
+      <button type="button" class="restart-button">重新开始 ↻</button>
+    </div>
+    <section class="game-container" aria-label="猫猫2048棋盘，使用方向键或滑动移动方块">
+      <div class="game-message" role="status" aria-live="polite">
+        <p></p>
+        <div class="lower"><button type="button" class="keep-playing-button">继续养猫</button><button type="button" class="retry-button">再来一局</button></div>
+      </div>
+      <div class="grid-container" aria-hidden="true">
+        <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+        <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+        <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+        <div class="grid-row"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+      </div>
+      <div class="tile-container"></div>
+    </section>
+    <p class="game-explanation"><span class="keycap">↑</span><span class="keycap">↓</span><span class="keycap">←</span><span class="keycap">→</span> 方向键移动 · 也支持 WASD / 触屏滑动<br><span>相同数字相碰就合并，没有倒计时。进度自动保存在这个浏览器里。</span></p>
+    <details class="cat-guide">
+      <summary>看看猫猫成长图鉴 <span>2 → 2048</span></summary>
+      <div class="cat-levels"><span>2 · 小毛球</span><span>4 · 奶猫猫</span><span>8 · 伸懒腰</span><span>16 · 小呼噜</span><span>32 · 踩奶师</span><span>64 · 贴贴猫</span><span>128 · 猫队长</span><span>256 · 团子王</span><span>512 · 云朵猫</span><span>1024 · 大橘猫</span><span>2048 · 猫猫王</span></div>
+    </details>
+    <footer>改编自 Gabriele Cirulli 的 <a href="https://github.com/gabrielecirulli/2048" target="_blank" rel="noopener noreferrer">2048</a> · <a href="../../licenses/cat-2048.txt">MIT 许可</a></footer>
+  </main>
+  <script src="js/keyboard_input_manager.js"></script>
+  <script src="js/html_actuator.js"></script>
+  <script src="js/grid.js"></script>
+  <script src="js/tile.js"></script>
+  <script src="js/local_storage_manager.js"></script>
+  <script src="js/game_manager.js"></script>
+  <script src="js/application.js"></script>
+</body>
+</html>

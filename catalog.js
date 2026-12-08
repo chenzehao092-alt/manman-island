@@ -1,0 +1,17 @@
+/* Curated game catalogue. Each slug represents one distinct gameplay. */
+window.CritterGames = [
+ {id:'dog-blocks',animal:'dog',animalName:'小狗',title:'狗狗落块',subtitle:'把小积木，叠成好心情。',category:'轻挑战',mechanic:'落块消行',color:'#f5dfbd',accent:'#b18a51',tags:['经典','可暂停'],controls:'方向键 / 屏幕按钮',repo:'jakesgordon/javascript-tetris',scene:'blocks'},
+ {id:'cat-2048',animal:'cat',animalName:'小猫',title:'猫猫 2048',subtitle:'小毛球碰一碰，快乐翻一倍。',category:'动动脑',mechanic:'数字合成',color:'#f2dfe4',accent:'#b17e91',tags:['经典','存进度'],controls:'方向键 / 滑动',repo:'gabrielecirulli/2048',scene:'numbers'},
+ {id:'rabbit-sokoban',animal:'rabbit',animalName:'兔兔',title:'兔兔推箱子',subtitle:'帮兔兔收好今天的胡萝卜。',category:'动动脑',mechanic:'推箱子',color:'#e5ecd8',accent:'#7c9967',tags:['关卡','慢慢想'],controls:'方向键 / 屏幕按钮',repo:'taniarascia/sokoban',scene:'crates'},
+ {id:'pig-go',animal:'pig',animalName:'小猪',title:'猪猪围棋',subtitle:'一方小棋盘，一段慢时光。',category:'棋盘时光',mechanic:'围棋',color:'#f5dfd7',accent:'#b37f6e',tags:['9路','可人机'],controls:'鼠标 / 触屏落子',repo:'waltheri/wgo.js',scene:'go'},
+ {id:'fox-mines',animal:'fox',animalName:'狐狸',title:'狐狸寻宝',subtitle:'跟着数字，找出森林里的安全小路。',category:'动动脑',mechanic:'扫雷',color:'#f1e0c5',accent:'#af8753',tags:['首点安全','可标旗'],controls:'点击 / 标旗按钮',repo:'muan/emoji-minesweeper',scene:'mines'},
+ {id:'penguin-breakout',animal:'penguin',animalName:'企鹅',title:'企鹅冰砖',subtitle:'接住小雪球，敲出一片晴天。',category:'轻挑战',mechanic:'打砖块',color:'#dcebf0',accent:'#6b92a0',tags:['可暂停','轻运动'],controls:'鼠标 / 拖动 / 按钮',repo:'jakesgordon/javascript-breakout',scene:'bricks'},
+ {id:'hamster-memory',animal:'hamster',animalName:'仓鼠',title:'仓鼠藏宝箱',subtitle:'翻开两张卡片，找回成对的小宝贝。',category:'随手玩',mechanic:'翻牌配对',color:'#efe5c8',accent:'#a4975b',tags:['不计时','记忆力'],controls:'鼠标 / 触屏翻牌',repo:'taniarascia/memory',scene:'cards'},
+ {id:'panda-reversi',animal:'panda',animalName:'熊猫',title:'熊猫黑白棋',subtitle:'黑白之间，藏着一点小机灵。',category:'棋盘时光',mechanic:'黑白棋',color:'#e2eadf',accent:'#7c9173',tags:['可人机','可双人'],controls:'鼠标 / 触屏落子',repo:'VinayV9/Reversi-game',scene:'reversi'},
+ {id:'turtle-snake',animal:'turtle',animalName:'小龟',title:'小龟吃果果',subtitle:'带着长长的小队，慢悠悠找点心。',category:'轻挑战',mechanic:'贪吃蛇',color:'#dfeacb',accent:'#88a262',tags:['慢速起步','可暂停'],controls:'方向键 / 方向按钮',repo:'rembound/Snake-Game-HTML5',scene:'snake'},
+ {id:'otter-slide',animal:'otter',animalName:'海獭',title:'海獭滑块',subtitle:'挪一挪小石头，把顺序整理好。',category:'动动脑',mechanic:'数字华容道',color:'#e1e9e8',accent:'#79938d',tags:['3×3 / 4×4','可解棋盘'],controls:'鼠标 / 触屏点击',repo:'arnisritins/15-Puzzle',scene:'slide'},
+ {id:'owl-sudoku',animal:'owl',animalName:'猫头鹰',title:'猫头鹰数独',subtitle:'在安静的夜里，填好每一个数字。',category:'动动脑',mechanic:'数独',color:'#e5e0ee',accent:'#9482aa',tags:['唯一解','可提示'],controls:'数字键 / 屏幕数字',repo:'robatron/sudoku.js',scene:'sudoku'},
+ {id:'deer-connect4',animal:'deer',animalName:'小鹿',title:'小鹿四子棋',subtitle:'让四颗小果子，排成一条线。',category:'棋盘时光',mechanic:'四子棋',color:'#efe2cf',accent:'#a28b63',tags:['可人机','可双人'],controls:'鼠标 / 触屏选列',repo:'bryanbraun/connect-four',scene:'connect'},
+ {id:'hedgehog-catch',animal:'hedgehog',animalName:'刺猬',title:'刺猬躲猫猫',subtitle:'种一圈小灌木，留住这位散步选手。',category:'动动脑',mechanic:'六角围堵',color:'#e6e7d4',accent:'#929467',tags:['可悔棋','轻松模式'],controls:'鼠标 / 触屏种树',repo:'ganlvtech/phaser-catch-the-cat',scene:'catch'},
+ {id:'raccoon-music',animal:'raccoon',animalName:'浣熊',title:'浣熊小乐队',subtitle:'随手敲一敲，今天的快乐有声音。',category:'随手玩',mechanic:'乐器与节奏',color:'#e4dfec',accent:'#9680ac',tags:['乐器','节奏练习'],controls:'键盘 / 触屏乐器',repo:'Externalizable/bongo.cat',scene:'music'}
+];
